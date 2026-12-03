@@ -175,9 +175,99 @@
             <p class="reserva-limite">Límite diario: 50 tazas especiales</p>
           </div>
 
-          <form id="reservaForm" class="formulario"></form>
+          <form id="reservaForm" class="formulario">
+            <div class="campo">
+              <label class="campo-etiqueta" for="nombre"
+                >Nombre Completo:
+              </label>
+              <input
+                class="campo-control"
+                type="text"
+                id="nombre"
+                name="nombre"
+                required
+              />
+            </div>
+
+            <!-- Campos Fecha y Método -->
+            <div class="dos-campos">
+              <div class="campo">
+                <label class="campo-etiqueta" for="reservaFecha">Fecha</label>
+
+                <input
+                  class="campo-control"
+                  type="date"
+                  id="reservaFecha"
+                  name="fecha"
+                  required
+                />
+              </div>
+
+              <div class="campo">
+                <label class="campo-etiqueta" for="metodoSeleccionado"
+                  >Método Especial</label
+                >
+
+                <select
+                  class="campo-control"
+                  name="metodo"
+                  id="metodoSeleccionado"
+                  required
+                >
+                  <option value="">Selecciona...</option>
+                  <option value="v60">V60 (5.00€)</option>
+                  <option value="kyoto">Kyoto Drip (7.00€)</option>
+                  <option value="siphon">Siphon (8.00€)</option>
+                  <option value="cata">Cata Semanal (25.00€)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Este bloque lo modifica el Javascript según el método elegido -->
+            <div class="campo">
+              <label class="campo-etiqueta" for="cantidadTazas"
+                >Cantidad de Tazas (Max. 2 por persona)</label
+              >
+              <input
+                class="campo-control"
+                type="number"
+                name="cantidad"
+                min="1"
+                max="2"
+                value="1"
+              />
+              <p class="campo-ayuda" id="ayudaCantidad">
+                Ayúdanos a cuidar nuestra cuota de 50 tazas diarias.
+              </p>
+            </div>
+
+            <!-- Aquí aparece el mensaje de error o de éxito -->
+            <div id="messageContainer" class="mensaje" hidden></div>
+
+            <!-- Botón para confirmar pedido o reserva -->
+            <button type="submit" class="boton boton-primario">
+              Confirmar Reserva
+            </button>
+          </form>
         </div>
       </section>
     </main>
+
+    <footer class="pie">
+      <div class="contenedor pie-contenedor">
+        <div class="pie-marca">
+          <span class="pie-logo">OOKINI</span>
+          <p class="pie-lema">Artesanos del café filtrado.</p>
+        </div>
+
+        <div class="pie-horario">
+          <p class="pie-cursiva">Abierto todos los días</p>
+          <p>8:00 - 19:00</p>
+          <p class="pie-legal">
+            ©️ 2026 Ookini Café de Especialidad with 💜 by Atigra Makers
+          </p>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
