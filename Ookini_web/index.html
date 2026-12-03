@@ -1,9 +1,20 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ookini Web</title>
+
+    <!-- Cargamos las fuentes de google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Enlazamos los estilos y el javascript -->
+    <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
@@ -14,7 +25,6 @@
         <img
           src="https://images.pexels.com/photos/34450955/pexels-photo-34450955.jpeg"
           alt="Logo de la empresa Ookini"
-          width="100px"
         />
       </figure>
       <!-- Menú de navegación -->
@@ -32,7 +42,7 @@
             <a href="#historia" class="enlace">Historia</a>
           </li>
           <li>
-            <a href="#reservar" class="boton boton-reservar boton-pequeño"
+            <a href="#reservar" class="boton boton-reservar boton-pequeno"
               >Reservar</a
             >
           </li>
@@ -60,7 +70,7 @@
       </section>
 
       <!-- Sección Métodos -->
-      <section id="metodos">
+      <section id="metodos" class="seccion seccion-blanca">
         <div class="contenedor">
           <h2 class="titulo-seccion titulo-grande">El Menú de Extracción</h2>
           <div class="subrayado"></div>
@@ -119,7 +129,7 @@
       </section>
 
       <!-- Sección Catas -->
-      <section id="catas">
+      <section id="catas" class="seccion seccion-gris">
         <div class="contenedor-catas">
           <div class="catas-ilustracion">
             <div class="catas-imagen">🥣</div>
@@ -155,7 +165,7 @@
       </section>
 
       <!-- Sección Historia (about us) -->
-      <section id="historia">
+      <section id="historia" class="seccion seccion-blanca">
         <div class="contenedor historia">
           <h2 class="titulo-seccion">El origen: OOKINI</h2>
           <p class="historia-frase">"Una palabra, un sentimiento de Kioto.</p>
@@ -168,7 +178,7 @@
       </section>
 
       <!-- Sección Reservas -->
-      <section id="reservar">
+      <section id="reservar" class="seccion seccion-verde">
         <div class="contenedor">
           <div class="reserva">
             <h2 class="reserva-titulo">Reserva tu experiencia</h2>
