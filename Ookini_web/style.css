@@ -26,13 +26,15 @@ header {
   display: flex;
   align-items: center; /* Alinea los elementos hijos en el eje vertical */
   justify-content: space-between; /* Alinea los elementos hijo en el eje horizontal */
+
+  z-index: 20;
 }
 
 /* Los titulos usan otro tipo de letra */
 h1,
 h2,
 h3 {
-  font-family: monospace;
+  font-family: 'Playfair Display';
   color: #111827;
 }
 
@@ -80,6 +82,19 @@ a {
   text-transform: uppercase;
 }
 
+/* Colores de los botones */
+
+.boton-menta {
+  background-color: #a7f3d0;
+  color: #064e3b;
+}
+
+.boton-grande {
+  padding: 16px 40px;
+  font-size: 18px;
+  line-height: 28px;
+}
+
 /* Logo del header */
 
 .marca {
@@ -99,4 +114,46 @@ a {
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.1em;
+}
+
+/* Portada - Hero */
+
+/* Modificamos el contenedor principal */
+.portada {
+  position: relative;
+  height: 100vh; /* indicamos que la portada ocupe todo el alto del viewport*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portada-contenido {
+  position: relative;
+  max-width: 768px;
+  padding: 24px;
+  text-align: center;
+}
+
+.portada-antetitulo {
+  margin-bottom: 1.5rem;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 800;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #065f46;
+}
+
+.portada-titulo {
+  margin-bottom: 24px;
+  font-size: 60px;
+  font-weight: 700;
+}
+
+.portada-texto {
+  margin-bottom: 40px;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 300;
+  color: #4b5563;
 }
