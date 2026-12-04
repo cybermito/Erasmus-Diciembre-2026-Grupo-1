@@ -4,6 +4,7 @@
   margin: 0;
   padding: 0;
 }
+
 /* Estilos Base */
 
 /* Al pulsar un enlace del menú, el scroll es suave */
@@ -56,6 +57,13 @@ a {
 
 .seccion {
   padding: 96px 24px;
+}
+
+/* Títulos generales en cada sección */
+.titulo-seccion {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 700;
 }
 
 /* Estilos tipo botón */
@@ -156,4 +164,24 @@ a {
   line-height: 28px;
   font-weight: 300;
   color: #4b5563;
+}
+
+/* Sección Métodos */
+
+.titulo-grande {
+  text-align: center;
+}
+
+.subrayado {
+  width: 80px;
+  height: 4px;
+  margin: 16px auto;
+  background-color: #a7f3d0;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: 3fr;
+  gap: 48px;
+  margin-bottom: 80px;
 }
