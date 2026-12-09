@@ -3,6 +3,7 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 /* Estilos Base */
@@ -22,6 +23,7 @@ body {
 
 header {
   max-width: 1152px;
+  min-width: 768px;
   margin: 0 auto;
   padding: 10px 24px;
   display: flex;
@@ -97,6 +99,14 @@ a {
   color: #064e3b;
 }
 
+/* Aplicamos pseudoclases */
+.boton-menta:hover {
+  background-color: #6ee7b7;
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
 .boton-grande {
   padding: 16px 40px;
   font-size: 18px;
@@ -106,11 +116,18 @@ a {
 /* Logo del header */
 
 .marca {
-  width: 100px;
+  width: 200px;
+  height: 120px;
+  border-radius: 10px;
+  overflow: hidden;
 }
 
 .marca img {
-  width: 100%;
+  height: 100%;
+}
+
+.navegacion {
+  padding: 10px;
 }
 
 .enlaces {
@@ -181,7 +198,422 @@ a {
 
 .tarjetas {
   display: grid;
-  grid-template-columns: 3fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 48px;
   margin-bottom: 80px;
 }
+
+.tarjeta {
+  background-color: #f9fafb;
+  padding: 32px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+}
+
+/* Creamos un efecto al pasar el ratón por encima */
+.tarjeta:hover {
+  border-color: #a7f3d0;
+}
+
+.tarjeta-icono {
+  margin-bottom: 24px;
+  font-size: 36px;
+  line-height: 40px;
+}
+
+.tarjeta-titulo {
+  margin-bottom: 0 8px;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+}
+
+.tarjeta-subtitulo {
+  margin-bottom: 16px;
+  font-size: 14px;
+  line-height: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #4b5563;
+}
+
+.tarjeta-texto {
+  margin-bottom: 24px;
+  line-height: 24px;
+  color: #4b5563;
+}
+
+/* Los precios los ponemos con otro tipo de fuente */
+.precio {
+  margin: 0;
+  font-family: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  font-size: 24px;
+  line-height: 32px;
+  color: #047857;
+}
+
+/* Tarjeta Walkin */
+.walkin {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px;
+  background-color: #ecfdf5;
+  border: 1px solid #d1fae5;
+  border-radius: 24px;
+}
+
+.walkin-texto {
+  margin-bottom: 24px;
+}
+
+.walkin-antetitulo {
+  margin-bottom: 8px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #059669;
+}
+
+.walkin-titulo {
+  margin: 0 0 16px;
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+}
+
+.walkin-cita {
+  max-width: 512px;
+  font-style: italic;
+  color: #4b5563;
+}
+
+.walkin-precio {
+  text-align: center;
+}
+
+.precio-walkin {
+  margin-bottom: 8px;
+  font-size: 36px;
+  line-height: 40px;
+  color: #065f46;
+}
+
+.walkin-nota {
+  font-size: 12px;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: #059669;
+}
+
+/* Sección Catas */
+
+.catas {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.catas-ilustracion {
+  position: relative;
+  width: 100%;
+}
+
+/* Cuadrado color y el emoji de la cata */
+
+.catas-imagen {
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 96px;
+  line-height: 96px;
+  background-color: #a7f3d0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Tarjeta blanca con el contenido de cupos, montada en una esquina del cuadrado */
+
+.catas-insignia {
+  position: absolute;
+  right: -24px;
+  bottom: -24px;
+  padding: 24px;
+  background-color: white;
+  border-radius: 12px;
+  /* Podemos definir dos sombras a un mismo elemento para dar más profundidad y realismo.  */
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.catas-cupos {
+  margin-bottom: 4px;
+  font-weight: 700;
+  color: #065f46;
+}
+
+.cata-cupos-nota {
+  font-size: 12px;
+  line-height: 16px;
+  text-transform: uppercase;
+  letter-spacing: -0.05em;
+  color: #9ca3af;
+}
+
+.catas-contenido {
+  width: 100%;
+}
+
+/* Título de la cata */
+.titulo-catas {
+  margin-bottom: 24px;
+  font-style: italic;
+}
+
+.catas-texto {
+  margin-bottom: 32px;
+  line-height: 24px;
+  color: #4b5563;
+}
+
+/* Lista de ventajas de la cata semanal */
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.lista li {
+  display: flex;
+  align-items: center;
+  color: #374151;
+}
+
+.lista-icono {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background-color: #a7f3d0;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+/* Sección Historia */
+
+.historia {
+  max-width: 896px;
+  text-align: center;
+}
+
+.historia .titulo-seccion {
+  margin-bottom: 32px;
+}
+
+.historia-frase {
+  margin-bottom: 32px;
+  font-family: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  font-size: 24px;
+  line-height: 39px;
+  font-style: italic;
+  color: #6b7280;
+}
+
+.historia-texto {
+  font-size: 18px;
+  line-height: 36px;
+  color: #4b5563;
+}
+
+/* Sección Reserva - Formulario */
+
+/* Tarjeta blanca del formulario (centrada y con sombra) */
+.reserva {
+  max-width: 672px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.reserva-cabecera {
+  padding: 32px;
+  text-align: center;
+  background-color: #065f46;
+  color: white;
+}
+
+.reserva-titulo {
+  margin: 0;
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+  color: white;
+}
+
+.reserva-limite {
+  margin-top: 8px;
+  opacity: 0.8;
+}
+
+/* formulario */
+/* Campos apilados uno debajo de otro */
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fecha y método uno al lado del otro */
+.dos-campos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Estilos a los label */
+.campo-etiqueta {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+/* Estilos para los input */
+.campo-control {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: inherit; /* Hereda la fuente del body */
+  font-size: 16px;
+  line-height: 24px;
+  color: #1f2937;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  outline: none;
+}
+
+/* Cambio color al enfocar en un campo */
+.campo-control:focus {
+  border-color: #a7f3d0;
+  box-shadow: 0 0 0 2px #a7f3d0;
+}
+
+.campo-ayuda {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #9ca3af;
+}
+
+/* Botón de enviar (formulario de reserva): ocupa todo el ancho */
+.boton-primario {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  line-height: 28px;
+  border-radius: 12px; /* esquinas poco redondeadas */
+  background-color: #065f46;
+  color: #ffffff;
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.boton-primario:hover {
+  background-color: #064e3b;
+  box-shadow:
+    0 10px 15px -3px #a7f3d0,
+    0 4px 6px -4px #a7f3d0;
+}
+
+/* Mensaje que muestra el JavaScript (oculto al cargar) */
+.mensaje {
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.mensaje-error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.mensaje-exito {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+/* Footer */
+.pie {
+  padding: 48px 24px;
+  background-color: #111827;
+  color: #ffffff;
+}
+
+.pie-contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pie-marca {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.pie-logo {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  color: #ffffff;
+}
+
+.pie-lema {
+  margin-top: 8px;
+  color: #9ca3af;
+}
+
+.pie-cursiva {
+  margin: 0 0 8px;
+  font-style: italic;
+  color: #9ca3af;
+}
+
+.pie-horario {
+  text-align: center;
+}
+
+.pie-legal {
+  margin-top: 16px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #6b7280;
+}
+
+/*A partir de aquí vendrían las media query para adaptar a pantallas pequeñas o grandes, dependiendo del diseño escogido.
+
+Mobile-First
+PC-First
+*/
