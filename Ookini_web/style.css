@@ -213,6 +213,7 @@ a {
 /* Creamos un efecto al pasar el ratón por encima */
 .tarjeta:hover {
   border-color: #a7f3d0;
+  background-color: #6ee7b7;
 }
 
 .tarjeta-icono {
